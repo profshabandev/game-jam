@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" fill="#000810"/>
+  <circle cx="64" cy="64" r="50" fill="none" stroke="#00ffff" stroke-width="3" opacity="0.8"/>
+  <text x="64" y="54" font-family="monospace" font-size="28" fill="#00ffff" text-anchor="middle" font-weight="bold">DEEP</text>
+  <text x="64" y="82" font-family="monospace" font-size="20" fill="#00ccff" text-anchor="middle">DESCENT</text>
+  <circle cx="64" cy="100" r="5" fill="#00ffff" opacity="0.6"/>
+</svg>
